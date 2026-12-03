@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "lazer.kugou",
+      "name": "酷狗音乐",
+      "version": "0.2.1",
+      "license": "MIT",
+      "author": "VincentZyu",
+      "file": "plugins/lazer.kugou.zip",
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-kugou"
+    },
+    {
+      "id": "lazer.youtube",
+      "name": "YouTube Music",
+      "version": "0.2.8",
+      "license": "MIT",
+      "author": "VincentZyu",
+      "file": "plugins/lazer.youtube.zip",
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-youtube"
+    },
+    {
+      "id": "community.bilibili.music",
+      "name": "哔哩哔哩",
+      "version": "0.6.1",
+      "license": "MIT",
+      "author": "YG",
+      "file": "plugins/community.bilibili.music.zip",
+      "upstream": "https://github.com/kumthor/lazer-plugin-bilibili"
+    },
+    {
+      "id": "community.spotube.music",
+      "name": "Spotube",
+      "version": "0.2.4",
+      "license": "AGPL-3.0",
+      "author": "VincentZyu",
+      "file": "plugins/community.spotube.music.zip",
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-spotube"
+    }
+  ]
+}
