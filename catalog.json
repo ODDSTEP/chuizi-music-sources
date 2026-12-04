@@ -8,7 +8,16 @@
       "license": "MIT",
       "author": "VincentZyu",
       "file": "plugins/lazer.kugou.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-kugou"
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-kugou",
+      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/lazer.kugou.zip",
+      "sha256": "a6fe6325f07590543c2729d6428b334aaf05927f25118c63ef9a17a489cd672a",
+      "platforms": [
+        "android"
+      ],
+      "tags": [
+        "gateway"
+      ],
+      "summary": "酷狗音乐（原生源·自有仓库托管）"
     },
     {
       "id": "lazer.youtube",
@@ -17,7 +26,16 @@
       "license": "MIT",
       "author": "VincentZyu",
       "file": "plugins/lazer.youtube.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-youtube"
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-youtube",
+      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/lazer.youtube.zip",
+      "sha256": "d478b795d7c4e311de4a6bf5ab1e7d195745da91ca6222021ddc7dfbae283660",
+      "platforms": [
+        "android"
+      ],
+      "tags": [
+        "gateway"
+      ],
+      "summary": "YouTube Music（原生源·自有仓库托管）"
     },
     {
       "id": "community.bilibili.music",
@@ -26,7 +44,16 @@
       "license": "MIT",
       "author": "YG",
       "file": "plugins/community.bilibili.music.zip",
-      "upstream": "https://github.com/kumthor/lazer-plugin-bilibili"
+      "upstream": "https://github.com/kumthor/lazer-plugin-bilibili",
+      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/community.bilibili.music.zip",
+      "sha256": "2693e45c16f3f77b38dbb0343b775f87ccccb436062eeaa607a7030f8f6ec918",
+      "platforms": [
+        "android"
+      ],
+      "tags": [
+        "gateway"
+      ],
+      "summary": "哔哩哔哩（原生源·自有仓库托管）"
     },
     {
       "id": "community.spotube.music",
@@ -35,7 +62,16 @@
       "license": "AGPL-3.0",
       "author": "VincentZyu",
       "file": "plugins/community.spotube.music.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-spotube"
+      "upstream": "https://github.com/VincentZyu233/lazer-plugin-spotube",
+      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/community.spotube.music.zip",
+      "sha256": "609487eaa44f97133690319aa84e91573589f0a021fae2b09eca862a5d4368e7",
+      "platforms": [
+        "android"
+      ],
+      "tags": [
+        "gateway"
+      ],
+      "summary": "Spotube（原生源·自有仓库托管）"
     }
   ]
 }
