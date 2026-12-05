@@ -1,77 +1,23 @@
 {
-  "schemaVersion": 1,
-  "plugins": [
+  "schemaVersion": 2,
+  "note": "原生源为随包内置的 Kotlin 实现，不通过市场下载安装；plugins 留空，社区 Lua 插件请到 lazer.naominet.dev 市场获取。",
+  "plugins": [],
+  "nativeSources": [
     {
-      "id": "lazer.kugou",
-      "name": "酷狗音乐",
-      "version": "0.2.1",
-      "license": "MIT",
-      "author": "VincentZyu",
-      "file": "plugins/lazer.kugou.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-kugou",
-      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/lazer.kugou.zip",
-      "sha256": "a6fe6325f07590543c2729d6428b334aaf05927f25118c63ef9a17a489cd672a",
-      "platforms": [
-        "android"
-      ],
-      "tags": [
-        "gateway"
-      ],
-      "summary": "酷狗音乐（原生源·自有仓库托管）"
-    },
-    {
-      "id": "lazer.youtube",
-      "name": "YouTube Music",
-      "version": "0.2.8",
-      "license": "MIT",
-      "author": "VincentZyu",
-      "file": "plugins/lazer.youtube.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-youtube",
-      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/lazer.youtube.zip",
-      "sha256": "d478b795d7c4e311de4a6bf5ab1e7d195745da91ca6222021ddc7dfbae283660",
-      "platforms": [
-        "android"
-      ],
-      "tags": [
-        "gateway"
-      ],
-      "summary": "YouTube Music（原生源·自有仓库托管）"
-    },
-    {
-      "id": "community.bilibili.music",
+      "id": "bilibili",
       "name": "哔哩哔哩",
-      "version": "0.6.1",
-      "license": "MIT",
-      "author": "YG",
-      "file": "plugins/community.bilibili.music.zip",
-      "upstream": "https://github.com/kumthor/lazer-plugin-bilibili",
-      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/community.bilibili.music.zip",
-      "sha256": "2693e45c16f3f77b38dbb0343b775f87ccccb436062eeaa607a7030f8f6ec918",
-      "platforms": [
-        "android"
-      ],
-      "tags": [
-        "gateway"
-      ],
-      "summary": "哔哩哔哩（原生源·自有仓库托管）"
+      "type": "kotlin-native",
+      "embedded": true,
+      "sourceDir": "sources/app/src/main/java/com/smartisan/music/online/bilibili/",
+      "capabilities": ["search", "login_qr", "playlists", "favorites", "stream", "lyrics", "collection_manage"]
     },
     {
-      "id": "community.spotube.music",
-      "name": "Spotube",
-      "version": "0.2.4",
-      "license": "AGPL-3.0",
-      "author": "VincentZyu",
-      "file": "plugins/community.spotube.music.zip",
-      "upstream": "https://github.com/VincentZyu233/lazer-plugin-spotube",
-      "download": "https://raw.githubusercontent.com/ODDSTEP/chuizi-music-sources/master/plugins/community.spotube.music.zip",
-      "sha256": "609487eaa44f97133690319aa84e91573589f0a021fae2b09eca862a5d4368e7",
-      "platforms": [
-        "android"
-      ],
-      "tags": [
-        "gateway"
-      ],
-      "summary": "Spotube（原生源·自有仓库托管）"
+      "id": "netease",
+      "name": "网易云音乐",
+      "type": "kotlin-native",
+      "embedded": true,
+      "sourceDir": "sources/app/src/main/java/com/smartisan/music/online/netease/",
+      "capabilities": ["search", "login_qr", "playlists", "favorites", "stream", "lyrics", "collection_manage"]
     }
   ]
 }
